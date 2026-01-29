@@ -1,0 +1,5 @@
+{
+  "name": "AceIt AI - Exam Preparation Agent",
+  "description": "A beginner-friendly AI-powered exam prep tool that generates adaptive quizzes, analyzes performance, and creates personalized revision schedules using Google Gemini.",
+  "requestFramePermissions": []
+}
